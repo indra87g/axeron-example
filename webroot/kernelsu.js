@@ -1,0 +1,8 @@
+/**
+ * Bundled by jsDelivr using Rollup v2.79.2 and Terser v5.39.0.
+ * Original file: /npm/kernelsu@1.0.6/index.js
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+let t=0;function n(n){return`${n}_callback_${Date.now()}_${t++}`}function e(t,e){return void 0===e&&(e={}),new Promise(((i,s)=>{const o=n("exec");function r(t){delete window[t]}window[o]=(t,n,e)=>{i({errno:t,stdout:n,stderr:e}),r(o)};try{ksu.exec(t,JSON.stringify(e),o)}catch(t){s(t),r(o)}}))}function i(){this.listeners={}}function s(){this.listeners={},this.stdin=new i,this.stdout=new i,this.stderr=new i}function o(t,e,i){void 0===e?e=[]:"object"==typeof e&&(i=e),void 0===i&&(i={});const o=new s,r=n("spawn");function c(t){delete window[t]}window[r]=o,o.on("exit",(t=>{c(r)}));try{ksu.spawn(t,JSON.stringify(e),JSON.stringify(i),r)}catch(t){o.emit("error",t),c(r)}return o}function r(t){ksu.fullScreen(t)}function c(t){ksu.toast(t)}i.prototype.on=function(t,n){this.listeners[t]||(this.listeners[t]=[]),this.listeners[t].push(n)},i.prototype.emit=function(t,...n){this.listeners[t]&&this.listeners[t].forEach((t=>t(...n)))},s.prototype.on=function(t,n){this.listeners[t]||(this.listeners[t]=[]),this.listeners[t].push(n)},s.prototype.emit=function(t,...n){this.listeners[t]&&this.listeners[t].forEach((t=>t(...n)))};export{e as exec,r as fullScreen,o as spawn,c as toast};export default null;
+//# sourceMappingURL=/sm/dcc57be7400db922b55b57dd3780821105404c4f8aa3a33b15344c3d20ba535c.map

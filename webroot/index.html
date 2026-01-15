@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hidup Jokowi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="title">
+                <h1>Pemerintahan Indonesia</h1>
+                <p>Control panel untuk mengatur negaramu.</p>
+            </div>
+            <div id="dateBar" class="date"></div>
+        </header>
+        
+        <main class="grid">
+            <!-- Avertical Synchronization -->
+            <div class="card">
+                <h2>Avertical Synchronization</h2>
+                <p>Enable or Disable Antek Async.</p>
+                <select id="asing">
+                    <option value="enabled">Enabled</option>
+                    <option value="disabled">Disabled</option>
+                </select>
+                <button id="applyAsyncBtn">Apply Antek Async</button>
+            </div>
+        </main>
+        
+        <section class="bottom">
+            <div class="log">
+                <h3>Activity Log</h3>
+                <pre id="logOutput">Ready? FIGHT!</pre>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <p>© 2025 Prabowo-Gibran</p>
+        </footer>
+    </div>
+    
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
